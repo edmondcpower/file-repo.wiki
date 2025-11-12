@@ -22,7 +22,7 @@ graph TD
         BA --> HA
         SA --> HA
 
-        HA --> DEC["Aggregate results to output hiring Decision"]
+        HA --> DEC["Aggregate results to output hiring decision and score"]
         DEC --> END[Output]
 
         subgraph Concurrent Tasks
