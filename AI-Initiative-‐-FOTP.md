@@ -41,6 +41,22 @@ graph TD
 
 linkStyle 7,8,9,10 stroke:#2ECC71,stroke-width:2px
 ```
+### Request
+POST /api/message
+Header:
+x-functions-key: [Key]
+Content-Type: application/json
+{
+	"message": "blah blah, prompt",
+	"sessionId": "[guid]",
+	"resumeUrl": "[url]
+}
+
+### Response
+{
+	"message": "blah blah, answer",
+	"sessionId": "[guid]"
+}
 
 ### Azure Function 
 Proxy function using Semantic Kernel to call AI Foundry Hiring Agent
