@@ -41,7 +41,12 @@ graph TD
 
 linkStyle 7,8,9,10 stroke:#2ECC71,stroke-width:2px
 ```
-### Request
+
+### Azure Function 
+Proxy function using Semantic Kernel to call AI Foundry Hiring Agent
+<img width="810" height="451" alt="image" src="https://github.com/user-attachments/assets/648100af-0712-4a4d-9fdd-59e5eef06b18" />
+
+#### Request
 ```json
 POST /api/message
 Header:
@@ -54,13 +59,10 @@ Content-Type: application/json
 }
 ```
 
-### Response
+#### Response
 ```json
 {
 	"message": "blah blah, answer",
 	"sessionId": "[guid]"
 }
 ```
-### Azure Function 
-Proxy function using Semantic Kernel to call AI Foundry Hiring Agent
-<img width="810" height="451" alt="image" src="https://github.com/user-attachments/assets/648100af-0712-4a4d-9fdd-59e5eef06b18" />
