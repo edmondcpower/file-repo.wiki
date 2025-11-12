@@ -1,7 +1,7 @@
 # Orchestration using pro code solution
 [AI Agent Orchestration Patterns - Azure Architecture Center | Microsoft Learn](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/ai-agent-design-patterns)
 
-#Concurrent Pattern
+### Concurrent Pattern
 ```mermaid
 graph TD
     A[Input] --> HA["Hiring Agent (Orchestrator)"]
@@ -41,5 +41,7 @@ graph TD
 
 linkStyle 7,8,9,10 stroke:#50C878,stroke-width:2px
 ```
-# Azure Function acting as a proxy using Semantic Kernel to call AI Foundry Hiring Agent
+
+### Azure Function 
+Proxy function using Semantic Kernel to call AI Foundry Hiring Agent
 <img width="810" height="451" alt="image" src="https://github.com/user-attachments/assets/648100af-0712-4a4d-9fdd-59e5eef06b18" />
