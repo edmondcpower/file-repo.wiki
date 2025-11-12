@@ -1,7 +1,7 @@
 #Orchestration using pro code solution
 [AI Agent Orchestration Patterns - Azure Architecture Center | Microsoft Learn](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/ai-agent-design-patterns)
 
-![image.png](/.attachments/image-3d47636f-2e26-4085-9b6c-30a682fd73f6.png)
+<img width="810" height="451" alt="image" src="https://github.com/user-attachments/assets/648100af-0712-4a4d-9fdd-59e5eef06b18" />
 
 #Concurrent Pattern
 ```mermaid
