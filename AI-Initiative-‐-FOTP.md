@@ -1,7 +1,10 @@
-# Orchestration using pro code solution
+# Multi-Agent Resume Analysis and Scoring
+
+### Orchestration Pattern
+
+We are using the concurrent pattern. See: 
 [AI Agent Orchestration Patterns - Azure Architecture Center | Microsoft Learn](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/ai-agent-design-patterns)
 
-### Concurrent Pattern
 ```mermaid
 graph TD
     A[Input] --> HA["Hiring Agent (Orchestrator)"]
