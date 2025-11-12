@@ -50,7 +50,7 @@ Content-Type: application/json
 {
 	"message": "blah blah, prompt",
 	"sessionId": "[guid]",
-	"resumeUrl": "[url]
+	"resumeUrl": "[url]"
 }
 ```
 
