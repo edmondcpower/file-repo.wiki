@@ -29,17 +29,17 @@ graph TD
             BA
             SA
         end
-        style HA fill:#4A90E2,stroke:#2E5C8A,stroke-width:3px,color:#fff
-        style DEC fill:#FFB84D,stroke:#CC8A3D,stroke-width:3px,color:#fff
-        style EMAIL fill:#98D8C8,stroke:#50C878,stroke-width:2px
-        
-        style IA fill:#E8F4F8,stroke:#4A90E2,stroke-width:2px
-        style EHA fill:#E8F4F8,stroke:#4A90E2,stroke-width:2px
-        style WHA fill:#E8F4F8,stroke:#4A90E2,stroke-width:2px
-    style BA fill:#E8F4F8,stroke:#4A90E2,stroke-width:2px
-    style SA fill:#E8F4F8,stroke:#4A90E2,stroke-width:2px
+    style HA fill:#5B9BD5,stroke:#7CB5EC,stroke-width:3px,color:#fff
+    style DEC fill:#FFA500,stroke:#FFD700,stroke-width:3px,color:#000
+    style EMAIL fill:#2ECC71,stroke:#27AE60,stroke-width:2px,color:#fff
+    
+    style IA fill:#34495E,stroke:#5DADE2,stroke-width:2px,color:#ECF0F1
+    style EHA fill:#34495E,stroke:#5DADE2,stroke-width:2px,color:#ECF0F1
+    style WHA fill:#34495E,stroke:#5DADE2,stroke-width:2px,color:#ECF0F1
+  style BA fill:#34495E,stroke:#5DADE2,stroke-width:2px,color:#ECF0F1
+  style SA fill:#34495E,stroke:#5DADE2,stroke-width:2px,color:#ECF0F1
 
-linkStyle 7,8,9,10 stroke:#50C878,stroke-width:2px
+linkStyle 7,8,9,10 stroke:#2ECC71,stroke-width:2px
 ```
 
 ### Azure Function 
