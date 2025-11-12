@@ -4,7 +4,7 @@
 ![image.png](/.attachments/image-3d47636f-2e26-4085-9b6c-30a682fd73f6.png)
 
 #Concurrent Pattern
-:::mermaid
+```mermaid
 graph TD
     A[Input] --> HA["Hiring Agent (Orchestrator)"]
         HA --> IA[Interview Agent]
@@ -42,3 +42,4 @@ graph TD
     style SA fill:#E8F4F8,stroke:#4A90E2,stroke-width:2px
 
 linkStyle 7,8,9,10 stroke:#50C878,stroke-width:2px
+```
