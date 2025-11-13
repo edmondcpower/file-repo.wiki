@@ -7,6 +7,9 @@ We are using the concurrent pattern. See:
 
 ```mermaid
 graph TD
+    AF[Azure Function] --> BA
+    AF --> SA
+    style AF fill:#0078D4,stroke:#106EBE,stroke-width:2px,color:#fff
     A[Input] --> HA["Hiring Agent (Orchestrator)"]
         HA --> IA[Interview Agent]
         HA --> EHA[Employee Handbook Agent]
