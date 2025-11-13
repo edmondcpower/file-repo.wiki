@@ -15,6 +15,7 @@ graph TD
         HA --> SA[Sentiments Agent]
 
         IA --> EMAIL["📨 Send Interview Questions via Email"]
+        EHA --> SEARCH["🔍 Azure AI Search (Vector Index)"]
         
         BA --> AF["⚡ Azure Function"]
         SA --> AF
@@ -39,14 +40,15 @@ graph TD
     style DEC fill:#FFA500,stroke:#FFD700,stroke-width:3px,color:#000
     style EMAIL fill:#2ECC71,stroke:#27AE60,stroke-width:2px,color:#fff
     style AF fill:#0078D4,stroke:#00BCF2,stroke-width:2px,color:#fff
+    style SEARCH fill:#0078D4,stroke:#00BCF2,stroke-width:2px,color:#fff
     
     style IA fill:#34495E,stroke:#5DADE2,stroke-width:2px,color:#ECF0F1
     style EHA fill:#34495E,stroke:#5DADE2,stroke-width:2px,color:#ECF0F1
     style WHA fill:#34495E,stroke:#5DADE2,stroke-width:2px,color:#ECF0F1
-  style BA fill:#34495E,stroke:#5DADE2,stroke-width:2px,color:#ECF0F1
-  style SA fill:#34495E,stroke:#5DADE2,stroke-width:2px,color:#ECF0F1
+    style BA fill:#34495E,stroke:#5DADE2,stroke-width:2px,color:#ECF0F1
+    style SA fill:#34495E,stroke:#5DADE2,stroke-width:2px,color:#ECF0F1
 
-linkStyle 7,8,9,10 stroke:#2ECC71,stroke-width:2pxraph
+linkStyle 8,9,10,11 stroke:#2ECC71,stroke-width:2px
 ```
 
 ### Azure Function 
