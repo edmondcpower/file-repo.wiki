@@ -7,8 +7,6 @@ We are using the concurrent pattern. See:
 
 ```mermaid
 graph TD
-    BA --> AF[Azure Function]
-    SA --> AF
     A[Input] --> HA["Hiring Agent (Orchestrator)"]
         HA --> IA[Interview Agent]
         HA --> EHA[Employee Handbook Agent]
@@ -17,6 +15,9 @@ graph TD
         HA --> SA[Sentiments Agent]
 
         IA --> EMAIL["📨 Send Interview Questions via Email"]
+        
+        BA --> AF["⚡ Azure Function"]
+        SA --> AF
         
         IA --> HA
         EHA --> HA
@@ -37,6 +38,7 @@ graph TD
     style HA fill:#5B9BD5,stroke:#7CB5EC,stroke-width:3px,color:#fff
     style DEC fill:#FFA500,stroke:#FFD700,stroke-width:3px,color:#000
     style EMAIL fill:#2ECC71,stroke:#27AE60,stroke-width:2px,color:#fff
+    style AF fill:#0078D4,stroke:#00BCF2,stroke-width:2px,color:#fff
     
     style IA fill:#34495E,stroke:#5DADE2,stroke-width:2px,color:#ECF0F1
     style EHA fill:#34495E,stroke:#5DADE2,stroke-width:2px,color:#ECF0F1
@@ -44,7 +46,7 @@ graph TD
   style BA fill:#34495E,stroke:#5DADE2,stroke-width:2px,color:#ECF0F1
   style SA fill:#34495E,stroke:#5DADE2,stroke-width:2px,color:#ECF0F1
 
-linkStyle 7,8,9,10 stroke:#2ECC71,stroke-width:2px
+linkStyle 7,8,9,10 stroke:#2ECC71,stroke-width:2pxraph
 ```
 
 ### Azure Function 
