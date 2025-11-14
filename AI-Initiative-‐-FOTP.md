@@ -1,5 +1,5 @@
 # Copilot Studio Job Assistant
-```
+```mermaid
 graph TD
     A[CPower Policy Chatbot] --> B[Answer Policy Questions]
     A --> C[Job Requisitions]
