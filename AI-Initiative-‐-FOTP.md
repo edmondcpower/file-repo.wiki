@@ -1,3 +1,31 @@
+# Copilot Studio Job Assistant
+```
+graph TD
+    A[CPower Policy Chatbot] --> B[Answer Policy Questions]
+    A --> C[Job Requisitions]
+    A --> D[Job Offers]
+    
+    C --> C1[Create Requisition]
+    C --> C2[Retrieve Requisition]
+    C --> C3[List Requisitions]
+    
+    C1 --> C1A[Generate Job Description]
+    
+    D --> D1[Submit Job Offer]
+    D --> D2[View Job Offers]
+    
+    B --> B1[Query Company Policies]
+    B --> B2[Return Policy Information]
+    
+    C1A --> C1B[Use Generated Description in Requisition]
+    
+    style A fill:#2E86AB
+    style B fill:#A23B72
+    style C fill:#F18F01
+    style D fill:#C73E1D
+    style C1A fill:#06A77D
+```
+
 # Multi-Agent Resume Analysis and Scoring
 
 ### Orchestration Pattern
