@@ -26,6 +26,28 @@ graph TD
     style C1A fill:#06A77D
 ```
 
+# Hiring Manger Portal
+```mermaid
+:::mermaid
+graph TD
+    A[Hiring Manager Portal] --> B[Add Candidate Form]
+    B --> C[Enter Candidate Details]
+    C --> D[Enter Prompt/Notes]
+    D --> E{Save Candidate}
+    E --> F[SQL Database]
+    F --> G[(Candidates Table)]
+    F --> H[(Prompts Table)]
+    E --> I[API Call]
+    I --> J[External API Service]
+    J --> K[Process Candidate Data]
+    K --> L[Return Response]
+    L --> M[Display Confirmation]
+    M --> N[View Candidates List]
+    N --> O[Update/Delete Options]
+    O --> E
+:::
+```
+
 # Multi-Agent Resume Analysis and Scoring
 
 ### Orchestration Pattern
