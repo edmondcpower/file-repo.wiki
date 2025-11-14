@@ -45,6 +45,7 @@ graph TD
     N --> O[Update/Delete Options]
     O --> E
 ```
+<img width="289" height="312" alt="image" src="https://github.com/user-attachments/assets/6671ad31-a8a5-4a1e-a7b8-a1c38a326a9e" />
 
 # Multi-Agent Resume Analysis and Scoring
 
