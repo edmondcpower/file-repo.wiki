@@ -100,6 +100,8 @@ Proxy function using Semantic Kernel to call AI Foundry Hiring Agent
 [Repo: ai-team-fotp-func](https://github.com/edmondcpower/ai-team-fotp-func)
 
 #### Request
+* If no threadId is provided, the function will create a new one and return to the client to be reused for subsequent requests.
+
 ```json
 POST /api/message
 Header:
@@ -107,15 +109,14 @@ x-functions-key: [Key]
 Content-Type: application/json
 {
 	"message": "blah blah, prompt",
-	"sessionId": "[guid]",
+	"threadId": "[guid]",
 	"resumeUrl": "[url]"
 }
 ```
-
 #### Response
 ```json
 {
 	"message": "blah blah, answer",
-	"sessionId": "[guid]"
+	"threadId": "[guid]"
 }
 ```
