@@ -28,7 +28,6 @@ graph TD
 
 # Hiring Manger Portal
 ```mermaid
-:::mermaid
 graph TD
     A[Hiring Manager Portal] --> B[Add Candidate Form]
     B --> C[Enter Candidate Details]
@@ -45,7 +44,6 @@ graph TD
     M --> N[View Candidates List]
     N --> O[Update/Delete Options]
     O --> E
-:::
 ```
 
 # Multi-Agent Resume Analysis and Scoring
