@@ -37,13 +37,6 @@ graph TD
     F --> G[(Candidates Table)]
     F --> H[(Prompts Table)]
     E --> I[API Call]
-    I --> J[External API Service]
-    J --> K[Process Candidate Data]
-    K --> L[Return Response]
-    L --> M[Display Confirmation]
-    M --> N[View Candidates List]
-    N --> O[Update/Delete Options]
-    O --> E
 ```
 <img width="289" height="312" alt="image" src="https://github.com/user-attachments/assets/6671ad31-a8a5-4a1e-a7b8-a1c38a326a9e" />
 
