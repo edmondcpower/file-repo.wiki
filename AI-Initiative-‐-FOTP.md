@@ -50,8 +50,8 @@ We are using the concurrent pattern. See:
 ```mermaid
 graph TD
     A[Input] --> HA["Hiring Agent (Orchestrator)"]
-        HA --> STORAGE["📦 Azure Storage Account (Resumes)"]
-        STORAGE --> HA
+        HA --> LA["⚡ Logic App (Resumes)"]
+        LA --> HA
         HA --> IA[Interview Agent]
         HA --> EHA[Employee Handbook Agent]
         HA --> WHA[Work History Agent]
@@ -85,7 +85,7 @@ graph TD
     style EMAIL fill:#2ECC71,stroke:#27AE60,stroke-width:2px,color:#fff
     style AF fill:#0078D4,stroke:#00BCF2,stroke-width:2px,color:#fff
     style SEARCH fill:#0078D4,stroke:#00BCF2,stroke-width:2px,color:#fff
-    style STORAGE fill:#0078D4,stroke:#00BCF2,stroke-width:2px,color:#fff
+    style LA fill:#0078D4,stroke:#00BCF2,stroke-width:2px,color:#fff
     
     style IA fill:#34495E,stroke:#5DADE2,stroke-width:2px,color:#ECF0F1
     style EHA fill:#34495E,stroke:#5DADE2,stroke-width:2px,color:#ECF0F1
