@@ -110,7 +110,7 @@ Content-Type: application/json
 {
 	"message": "blah blah, prompt",
 	"threadId": "[guid]",
-	"resumeUrl": "[url]"
+	"resumeId": "[resumeId]"
 }
 ```
 #### Response
