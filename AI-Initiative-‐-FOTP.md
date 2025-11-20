@@ -1,4 +1,4 @@
-# Copilot Studio Job Assistant
+# Hiring Manager Assistant (Copilot Studio)
 ```mermaid
 graph TD
     A[CPower Policy Chatbot] --> B[Answer Policy Questions]
