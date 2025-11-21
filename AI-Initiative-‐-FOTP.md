@@ -96,6 +96,8 @@ linkStyle 10,11,12,13,14 stroke:#2ECC71,stroke-width:2px
 ```
 
 ### Azure Function Proxy
+This is a workaround to bridge Copilot Studio assistant with AI Foundry agent.
+
 ```mermaid
 graph LR
     A[Client] -->|HTTP Request| B[Azure Function]
