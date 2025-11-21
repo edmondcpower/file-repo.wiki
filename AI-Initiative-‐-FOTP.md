@@ -43,8 +43,7 @@ graph TD
 # Multi-Agent Resume Analysis and Scoring
 
 ### Orchestration Pattern
-
-We are using the concurrent pattern. See: 
+Hiring Agent uses the concurrent pattern. See: 
 [AI Agent Orchestration Patterns - Azure Architecture Center | Microsoft Learn](https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/ai-agent-design-patterns)
 
 ```mermaid
@@ -96,12 +95,7 @@ graph TD
 linkStyle 10,11,12,13,14 stroke:#2ECC71,stroke-width:2px
 ```
 
-### Azure Function 
-Proxy function using Semantic Kernel to call AI Foundry Hiring Agent
-<img width="810" height="451" alt="image" src="https://github.com/user-attachments/assets/648100af-0712-4a4d-9fdd-59e5eef06b18" />
-
-[Repo: ai-team-fotp-func](https://github.com/edmondcpower/ai-team-fotp-func)
-
+### Azure Function Proxy
 ```mermaid
 graph LR
     A[Client] -->|HTTP Request| B[Azure Function]
@@ -111,6 +105,11 @@ graph LR
     C -->|Return Response| B
     B -->|HTTP Response| A
 ```
+
+Proxy function uses Semantic Kernel to call AI Foundry Hiring Agent
+<img width="810" height="451" alt="image" src="https://github.com/user-attachments/assets/648100af-0712-4a4d-9fdd-59e5eef06b18" />
+
+[Repo: ai-team-fotp-func](https://github.com/edmondcpower/ai-team-fotp-func)
 
 #### Request
 * If no threadId is provided, the function will create a new one and return to the client to be reused for subsequent requests.
