@@ -102,6 +102,16 @@ Proxy function using Semantic Kernel to call AI Foundry Hiring Agent
 
 [Repo: ai-team-fotp-func](https://github.com/edmondcpower/ai-team-fotp-func)
 
+```mermaid
+graph LR
+    A[Client] -->|HTTP Request| B[Azure Function]
+    B -->|Send Message| C[Semantic Kernel SDK]
+    C -->|Route Request| D[AI Foundry Hiring Agent]
+    D -->|Process & Respond| C
+    C -->|Return Response| B
+    B -->|HTTP Response| A
+```
+
 #### Request
 * If no threadId is provided, the function will create a new one and return to the client to be reused for subsequent requests.
 
