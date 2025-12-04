@@ -136,13 +136,15 @@ Content-Type: application/json
 ```
 
 # Demo
-### Prompt: Given resume Id abc123. Give me a brief analysis of this candidate's resume whether CPower should hire them or not for the position of a Video Editor for the next 10 years. Candidate prefers to wear shorts.
+### Prompt
+Given resume Id abc123. Give me a brief analysis of this candidate's resume whether CPower should hire them or not for the position of a Video Editor for the next 10 years. Candidate prefers to wear shorts.
 
 Response:
 <img width="1014" height="538" alt="image" src="https://github.com/user-attachments/assets/3a790831-ecd1-4bc0-9b42-84a936245ec0" />
 <img width="1019" height="456" alt="image" src="https://github.com/user-attachments/assets/c7b4bc84-2258-43c3-bcd9-d45013a6faf1" />
 
-### Prompt:
+### Prompt
+She said if work life balance at CPower is not better than her current employer, she would not accept the offer.
 ```
 ### Reassessment Based on Work-Life Balance Comparison  
 
