@@ -136,10 +136,33 @@ Content-Type: application/json
 ```
 
 # Demo
-Prompt: Given resume Id abc123. Give me a brief analysis of this candidate's resume whether CPower should hire them or not for the position of a Video Editor for the next 10 years. Candidate prefers to wear shorts.
+### Prompt: Given resume Id abc123. Give me a brief analysis of this candidate's resume whether CPower should hire them or not for the position of a Video Editor for the next 10 years. Candidate prefers to wear shorts.
 
+Response:
 <img width="1014" height="538" alt="image" src="https://github.com/user-attachments/assets/3a790831-ecd1-4bc0-9b42-84a936245ec0" />
 <img width="1019" height="456" alt="image" src="https://github.com/user-attachments/assets/c7b4bc84-2258-43c3-bcd9-d45013a6faf1" />
+
+### Prompt:
+```
+### Reassessment Based on Work-Life Balance Comparison  
+
+Kristen Connelly has expressed that she would not accept an offer unless CPower's work-life balance is better than her current employer, Blue Penguin Designs. Based on the sentiment analysis and company policies:  
+
+- **Blue Penguin Designs**: Offers a higher work-life balance rating (4.3, 80% positive) compared to CPower (3.9, 70% positive). Additionally, Blue Penguin Designs provides benefits like flexible PTO and a remote work stipend, which strongly support work-life balance.  
+
+- **CPower**: Offers flexible work arrangements, including remote work eligibility tied to the Family and Medical Leave Act (FMLA). While CPower emphasizes mental health support and reasonable work hours, its work-life balance rating is slightly lower than Blue Penguin Designs.  
+
+### Revised Hireability Scale  
+**Hireability Scale**: 6/10  
+
+Kristen's priority for work-life balance may not be fully met at CPower compared to her current employer. While CPower offers competitive benefits, it may not surpass the flexibility and work-life balance provided by Blue Penguin Designs.  
+
+### Final Decision  
+Kristen Connelly is a skilled candidate, but her strong preference for superior work-life balance may make her hesitant to join CPower unless the company can offer additional flexibility or benefits to match or exceed her current employer's offerings.  
+
+### Next Steps  
+Since the hireability scale is now 6/10, Kristen's candidacy will not be forwarded for further interview consideration unless CPower can address her concerns regarding work-life balance.
+```
 
 ## Thread Log
 <img width="1448" height="756" alt="image" src="https://github.com/user-attachments/assets/dc5cd7f6-2f3e-43eb-b06a-6f441678b62f" />
