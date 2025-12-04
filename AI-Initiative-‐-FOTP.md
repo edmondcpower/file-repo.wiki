@@ -140,3 +140,6 @@ Prompt: Given resume Id abc123. Give me a brief analysis of this candidate's res
 
 <img width="1014" height="538" alt="image" src="https://github.com/user-attachments/assets/3a790831-ecd1-4bc0-9b42-84a936245ec0" />
 <img width="1019" height="456" alt="image" src="https://github.com/user-attachments/assets/c7b4bc84-2258-43c3-bcd9-d45013a6faf1" />
+
+## Thread Log
+<img width="1448" height="756" alt="image" src="https://github.com/user-attachments/assets/dc5cd7f6-2f3e-43eb-b06a-6f441678b62f" />
