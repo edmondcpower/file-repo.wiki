@@ -168,3 +168,9 @@ Since the hireability scale is now 6/10, Kristen's candidacy will not be forward
 
 ## Thread Log
 <img width="1448" height="756" alt="image" src="https://github.com/user-attachments/assets/dc5cd7f6-2f3e-43eb-b06a-6f441678b62f" />
+
+# Lessons Learned
+* Use better LLM specific to resume analysis
+* Reduce size of prompt by passing only related information to reduce token consumption
+* Use TOON or CSV for efficiency: https://toonformat.dev/
+* Reduce Temperature so Agents don't get too "creative" in their response and possibly hallucinate.
