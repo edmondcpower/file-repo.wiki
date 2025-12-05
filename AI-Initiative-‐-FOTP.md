@@ -108,7 +108,7 @@ graph LR
     B -->|HTTP Response| A
 ```
 
-Proxy function uses Semantic Kernel to call AI Foundry Hiring Agent
+Proxy function uses Microsoft Agent Framework, the SDK successor to Semantic Kernel and AutoGen to call AI Foundry Hiring Agent. The graph below is SK, but can also be accomplished using MAF.
 <img width="810" height="451" alt="image" src="https://github.com/user-attachments/assets/648100af-0712-4a4d-9fdd-59e5eef06b18" />
 
 [Repo: ai-team-fotp-func](https://github.com/edmondcpower/ai-team-fotp-func)
