@@ -141,7 +141,7 @@ Given resume Id abc123. Give me a brief analysis of this candidate's resume whet
 
 Response:
 <img width="893" height="536" alt="image" src="https://github.com/user-attachments/assets/e57ec4c3-b24d-4941-8562-3d29b9ef15ba" />
-<img width="1019" height="456" alt="image" src="https://github.com/user-attachments/assets/c7b4bc84-2258-43c3-bcd9-d45013a6faf1" />
+<img width="877" height="438" alt="image" src="https://github.com/user-attachments/assets/8a072d95-0026-49a1-8305-a2f7ed63b3be" />
 
 ### Prompt
 She said if work life balance at CPower is not better than her current employer, she would not accept the offer.
