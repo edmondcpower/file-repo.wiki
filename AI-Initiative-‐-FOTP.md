@@ -178,4 +178,4 @@ Since the hireability scale is now 6/10, Kristen's candidacy will not be forward
 * Use better LLM specific to resume analysis
 * Reduce size of prompt by passing only related information to reduce token consumption
 * Use TOON or CSV for efficiency: https://toonformat.dev/
-* Reduce Temperature so Agents don't get too "creative" in their response and possibly hallucinate.
+* Reduce Temperature so Agents don't get too "creative" in their response
