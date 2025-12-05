@@ -140,7 +140,7 @@ Content-Type: application/json
 Given resume Id abc123. Give me a brief analysis of this candidate's resume whether CPower should hire them or not for the position of a Video Editor for the next 10 years. Candidate prefers to wear shorts.
 
 Response:
-<img width="1014" height="538" alt="image" src="https://github.com/user-attachments/assets/3a790831-ecd1-4bc0-9b42-84a936245ec0" />
+<img width="893" height="536" alt="image" src="https://github.com/user-attachments/assets/e57ec4c3-b24d-4941-8562-3d29b9ef15ba" />
 <img width="1019" height="456" alt="image" src="https://github.com/user-attachments/assets/c7b4bc84-2258-43c3-bcd9-d45013a6faf1" />
 
 ### Prompt
