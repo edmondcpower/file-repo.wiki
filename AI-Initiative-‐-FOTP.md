@@ -177,5 +177,6 @@ Since the hireability scale is now 6/10, Kristen's candidacy will not be forward
 # Lessons Learned
 * Use better LLM specific to resume analysis
 * Reduce size of prompt by passing only related information to reduce token consumption
-* Use TOON or CSV for efficiency: https://toonformat.dev/
+* Use TOON or CSV for efficiency. Toon format: https://toonformat.dev/
 * Reduce Temperature so Agents don't get too "creative" in their response
+* Leverage new Foundry Agent memory to remember top 3 candidates for comparison
