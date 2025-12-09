@@ -101,7 +101,7 @@ This is a workaround to bridge Copilot Studio assistant with AI Foundry agent.
 ```mermaid
 graph LR
     A[Client] -->|HTTP Request| B[Azure Function]
-    B -->|Send Message| C[Semantic Kernel SDK]
+    B -->|Send Message| C[Using MAF SDK]
     C -->|Route Request| D[AI Foundry Hiring Agent]
     D -->|Process & Respond| C
     C -->|Return Response| B
